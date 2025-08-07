@@ -1,0 +1,146 @@
+table ProductCatalog
+	lineageTag: 96c97ae2-479f-4e8b-94d9-6425ccd59145
+
+	column ProductID
+		dataType: int64
+		formatString: 0
+		lineageTag: d8dc4d1c-629c-4901-8c63-3dd8a0093f5a
+		summarizeBy: count
+		sourceColumn: ProductID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductNumber
+		dataType: string
+		lineageTag: 7f3da092-4559-4beb-b5e9-8d721b8a8663
+		summarizeBy: none
+		sourceColumn: ProductNumber
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column ProductName
+		dataType: string
+		lineageTag: a9ce939e-ae23-4524-baee-d0ffaf8a443a
+		summarizeBy: none
+		sourceColumn: ProductName
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column ProductModel
+		dataType: string
+		lineageTag: 758bc2b1-c25c-4b2e-a8ec-a5faf3f40583
+		summarizeBy: none
+		sourceColumn: ProductModel
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column ProductCategory
+		dataType: string
+		lineageTag: 28817c5c-a284-47c9-a59d-dd23d9b02d2d
+		summarizeBy: none
+		sourceColumn: ProductCategory
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column ProductSubcategory
+		dataType: string
+		lineageTag: 5576438a-e2e5-4ffe-b966-52ee23735eaa
+		summarizeBy: none
+		sourceColumn: ProductSubcategory
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column Description
+		dataType: string
+		lineageTag: 7993c471-7db1-4615-b057-0ef704e22f04
+		summarizeBy: none
+		sourceColumn: Description
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column CultureID
+		dataType: string
+		lineageTag: 39e48190-3528-4c2c-8b8a-edb211ffb293
+		summarizeBy: none
+		sourceColumn: CultureID
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column Color
+		dataType: string
+		lineageTag: f00fba72-8be8-41c3-9e1b-3255277987e3
+		summarizeBy: none
+		sourceColumn: Color
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column Size
+		dataType: string
+		lineageTag: 696dad66-84d3-48d2-8f20-ed00fd27adb3
+		summarizeBy: none
+		sourceColumn: Size
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column Weight
+		dataType: double
+		lineageTag: ac0c20c1-ca4f-47ae-89ea-d134b3f99763
+		summarizeBy: sum
+		sourceColumn: Weight
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ListPrice
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 93c0a4bd-10c9-40fc-848f-30d964a80644
+		summarizeBy: sum
+		sourceColumn: ListPrice
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column ID
+		dataType: int64
+		formatString: 0
+		lineageTag: a93768be-6df0-431d-a867-2e5d46574c78
+		summarizeBy: count
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ProductCatalog-c35a01f6-41af-4688-9eba-d857320c9619 = m
+		mode: import
+		source =
+				let
+				    Source = OData.Feed("http://services.odata.org/AdventureWorksV3/AdventureWorks.svc"),
+				    ProductCatalog_table = Source{[Name="ProductCatalog",Signature="table"]}[Data],
+				    #"Filtered Rows" = Table.SelectRows(ProductCatalog_table, each ([CultureID] = "en    "))
+				in
+				    #"Filtered Rows"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

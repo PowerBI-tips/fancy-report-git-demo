@@ -1,0 +1,67 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "1d22b1de27ab5226ec5e",
+  "position": {
+    "x": 209.51276102088167,
+    "y": 274.07192575406032,
+    "z": 7000,
+    "height": 163.22505800464037,
+    "width": 1050
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Ellipsis",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "15pt",
+                      "color": "#666666"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The three little dots found on the upper left hand corner of a visual.  Click these dots (the Ellipsis) enables a dropdown menu of additional options relating to the visual.  Note: not all visuals will be enbaled with the Ellipsis option."
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Demo of Ellipsis",
+                    "textStyle": {},
+                    "url": "https://powerbi.tips/2018/09/how-to-use-the-ellipsis-in-power-bi/"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

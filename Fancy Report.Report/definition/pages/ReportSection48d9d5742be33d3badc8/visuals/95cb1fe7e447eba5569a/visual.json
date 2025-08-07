@@ -1,0 +1,67 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "95cb1fe7e447eba5569a",
+  "position": {
+    "x": 205.85846867749419,
+    "y": 468.96751740139212,
+    "z": 5000,
+    "height": 154.69837587006961,
+    "width": 1052.4361948955916
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Focus Mode",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "15pt",
+                      "color": "#666666"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Focus Mode allows a user to focus the attention of the report to only one visual.  Full functionality of the visual is still preserved while allowing the user to see all the visual details on the full report canvas.  Only one visual at a time can enter focus mode."
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Demo of Focus Mode",
+                    "textStyle": {},
+                    "url": "https://powerbi.tips/2018/09/how-to-use-focus-mode-in-power-bi/"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

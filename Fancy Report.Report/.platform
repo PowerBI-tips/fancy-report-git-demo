@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Fancy Report"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0d3de754-22fc-40a5-a027-5109420771a9"
+  }
+}

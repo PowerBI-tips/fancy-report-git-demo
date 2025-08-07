@@ -1,0 +1,67 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "0990b589ae3b74b5b0ea",
+  "position": {
+    "x": 209.51276102088167,
+    "y": 656.55452436194889,
+    "z": 3500,
+    "height": 155.91647331786541,
+    "width": 1051.2180974477958
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Using Heirarchies",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "15pt",
+                      "color": "#666666"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "A heirarchy is an ordered set of columns.  For example, a Country, State, and City would be an example of a heirarchy.  Hierarchies can come in various forms with in a report.  Using the heirarchy in a visual allows the user to see the data at various levels. "
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Demo of Navigatin Heirarchies",
+                    "textStyle": {},
+                    "url": "https://powerbi.tips/2018/09/how-to-navigate-hierarchies/"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

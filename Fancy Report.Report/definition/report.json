@@ -1,0 +1,110 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.0.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY17SU12",
+      "reportVersionAtImport": {
+        "visual": "1.8.26",
+        "report": "2.0.26",
+        "page": "1.3.26"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "Sunset7262063261741989.json",
+      "reportVersionAtImport": {
+        "visual": "1.8.26",
+        "report": "2.0.26",
+        "page": "1.3.26"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY17SU12",
+          "path": "BaseThemes/CY17SU12.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "Sunset7262063261741989.json",
+          "path": "Sunset7262063261741989.json",
+          "type": "Image"
+        },
+        {
+          "name": "Overview980525157724317.png",
+          "path": "Overview980525157724317.png",
+          "type": "Image"
+        },
+        {
+          "name": "Yellow8043661616650397.png",
+          "path": "Yellow8043661616650397.png",
+          "type": "Image"
+        },
+        {
+          "name": "Orange49464188828017597.png",
+          "path": "Orange49464188828017597.png",
+          "type": "Image"
+        },
+        {
+          "name": "Pink3827537605272129.png",
+          "path": "Pink3827537605272129.png",
+          "type": "Image"
+        },
+        {
+          "name": "Purple750209706123921.png",
+          "path": "Purple750209706123921.png",
+          "type": "Image"
+        },
+        {
+          "name": "Artboard_1@2x4151076277881032.png",
+          "path": "Artboard_1@2x4151076277881032.png",
+          "type": "Image"
+        },
+        {
+          "name": "drillthrough9337508694607357.png",
+          "path": "drillthrough9337508694607357.png",
+          "type": "Image"
+        },
+        {
+          "name": "Ellipsis2907903214197225.png",
+          "path": "Ellipsis2907903214197225.png",
+          "type": "Image"
+        },
+        {
+          "name": "Focus_Mode7406586078222552.png",
+          "path": "Focus_Mode7406586078222552.png",
+          "type": "Image"
+        },
+        {
+          "name": "Hierarchies8134834281014831.png",
+          "path": "Hierarchies8134834281014831.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "defaultFilterActionIsDataFilter": true,
+    "defaultDrillFilterOtherVisuals": true,
+    "useEnhancedTooltips": true
+  },
+  "slowDataSourceSettings": {
+    "isCrossHighlightingDisabled": false,
+    "isSlicerSelectionsButtonEnabled": false,
+    "isFilterSelectionsButtonEnabled": false,
+    "isFieldWellButtonEnabled": false,
+    "isApplyAllButtonEnabled": false
+  }
+}
